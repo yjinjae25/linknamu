@@ -6,7 +6,7 @@ export default function LinkCard({ title, url }: Props) {
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className="block w-full rounded-xl border-2 border-neutral-300 bg-white px-5 py-4 dark:text-neutral-100 text-center font-medium transition hover:-translate-y-0.5 hover:border-emerald-500 hover:shadow-md dark:border-neutral-700 dark:bg-neutral-900 dark:hover:border-emerald-400"
+      className="block w-full rounded-3xl border border-white/60 bg-white/40 px-6 py-[1.125rem] text-center text-[0.95rem] font-medium text-stone-800 shadow-[0_8px_24px_-12px_rgba(120,72,40,0.25)] backdrop-blur-xl transition duration-300 hover:-translate-y-px hover:bg-white/60 hover:shadow-[0_12px_28px_-12px_rgba(120,72,40,0.3)] dark:border-white/10 dark:bg-white/5 dark:text-stone-100 dark:shadow-[0_8px_24px_-12px_rgba(0,0,0,0.5)] dark:hover:bg-white/10"
     >
       {title}
     </a>

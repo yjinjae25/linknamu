@@ -1,3 +1,19 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Pretendard Variable", Pretendard, -apple-system,
+      BlinkMacSystemFont, system-ui, "Segoe UI", "Apple SD Gothic Neo",
+      "Noto Sans KR", sans-serif;
+    /* 크림 -> 연한 살구 */
+    background: linear-gradient(160deg, #fffaf0 0%, #fff1e3 50%, #fddcc4 100%);
+    background-attachment: fixed;
+    letter-spacing: -0.01em;
+  }
+  .dark body {
+    background: linear-gradient(160deg, #1c1714 0%, #261c17 55%, #33241b 100%);
+    background-attachment: fixed;
+  }
+}
