@@ -1,4 +1,4 @@
-import LinkCard from "@/components/LinkCard";
+import LinkList from "@/components/LinkList";
 import ProfileHeader from "@/components/ProfileHeader";
 import ThemeToggle from "@/components/ThemeToggle";
 import { links, profile } from "@/data/profile";
@@ -14,9 +14,7 @@ export default function Home() {
 
         {/* 하단: 링크 카드 3개 (세로 배치) */}
         <section className="mt-12 flex flex-col gap-4">
-          {links.map((link) => (
-            <LinkCard key={link.id} title={link.title} url={link.url} />
-          ))}
+          <LinkList links={links} />
         </section>
 
         <footer className="mt-16 text-center tracking-widest text-stone-400 dark:text-stone-600">
